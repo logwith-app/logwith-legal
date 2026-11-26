@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LogWith プライバシーポリシー</title>
+  <style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f8f5;
+    --surface: #ffffff;
+    --border: #dfe5dc;
+    --text: #1c241d;
+    --muted: #58645a;
+    --accent: #2f6f4e;
+    --accent-bg: #e7f2eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111612;
+      --surface: #1a211c;
+      --border: #2c362e;
+      --text: #edf2ed;
+      --muted: #a6b3a8;
+      --accent: #7ec79d;
+      --accent-bg: #1e3326;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    line-height: 1.75;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 20px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .nav-link {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .nav-link.active {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+    color: var(--accent);
+  }
+  h1 { margin: 0 0 10px; font-size: 24px; line-height: 1.35; }
+  .meta {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  .meta a, footer a, .doc-link { color: var(--accent); }
+  .card {
+    margin-top: 14px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 16.5px; line-height: 1.45; }
+  .card p { margin: 0 0 8px; font-size: 14.5px; color: var(--muted); }
+  .card p:last-child { margin-bottom: 0; }
+  .link-list { display: grid; gap: 12px; margin-top: 16px; }
+  .doc-card {
+    display: block;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    text-decoration: none;
+    color: var(--text);
+  }
+  .doc-card strong { display: block; font-size: 17px; color: var(--accent); margin-bottom: 4px; }
+  .doc-card span { font-size: 14px; color: var(--muted); }
+  footer { margin-top: 24px; text-align: center; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <main>
+    <header>
+      <nav aria-label="法務ドキュメント">
+        <a class="nav-link" href="./terms.html">利用規約</a>
+        <a class="nav-link active" href="./privacy.html">プライバシーポリシー</a>
+      </nav>
+      <h1>LogWith プライバシーポリシー</h1>
+      <div class="meta">
+        施行日：2026年11月26日 ／ 版：2026-11-26-v1<br />
+        提供者：LogWith 運営者 ／ お問い合わせ：<a href="mailto:logwith27@gmail.com">logwith27@gmail.com</a>
+      </div>
+    </header>
+    <section class="card"><h2>1. 基本方針</h2><p>LogWith 運営者（以下「運営者」）は、利用者のプライバシーを尊重し、氏名・メールアドレス・電話番号などの個人を直接特定する登録情報を取得しない設計のもと、機能提供に必要な最小限の情報のみを取り扱います。</p></section>
+<section class="card"><h2>2. 端末内に保存される情報</h2><p>個人の習慣設定、日々の記録、個人用の添付写真、予定、バッジ、相棒の状態、テーマや通知設定、規約同意履歴、および作成されたバックアップファイルは利用者の端末内に保存されます。また、グループ認証用の匿名トークンは端末内の暗号化ストレージ（iOS Keychain / Android Keystore 相当）へ保管されます。</p></section>
+<section class="card"><h2>3. サーバーへ送信・保存される情報</h2><p>グループ機能の提供にあたり、認証トークンのSHA-256ハッシュ値、引き継ぎコードのハッシュ値、利用規約の同意版および同意日時、グループ名・アイコン・共通項目・メンバー情報・グループ記録（設定された公開項目および公開設定）・応援コメント・リアクション・ブロック設定をサーバーへ保存します。利用者の個人記録や個人写真がサーバーへ自動送信されることはありません。</p></section>
+<section class="card"><h2>4. プッシュ通知と外部配信サービス</h2><p>グループの更新通知を有効にした場合、Expo Push Service、Firebase Cloud Messaging（FCM）、または Apple Push Notification service（APNs）を通じて通知を配信するため、端末のPush通知トークンをサーバーに保存・利用します。通知本文にはグループ名および種別ごとの固定汎用文言のみを含め、投稿者名・記録内容・コメント本文・個人記録を含めません。</p></section>
+<section class="card"><h2>5. 報告時に保存される情報</h2><p>グループ内で報告が送信された場合、不正・規約違反の確認に必要な範囲で、報告対象の投稿・コメント・利用者に直接関わる報告時点のスナップショットのみを確認用として保存します。報告と無関係な周囲の記録や、利用者の個人記録・個人追加項目を自動収集することはありません。</p></section>
+<section class="card"><h2>6. 第三者提供と外部送信・トラッキング</h2><p>運営者は、法令に基づく開示要請がある場合、またはプッシュ通知配信やアプリストア決済処理など本アプリの機能提供に必要な外部サービスとの連携を除き、取得情報を第三者へ提供しません。本アプリは広告配信や行動追跡を目的とした第三者トラッキングを行いません。</p></section>
+<section class="card"><h2>7. 保持期間・退出/追放およびアカウント削除</h2><p>グループからの退出または追放後、当該グループ内の本人データ（個人追加項目・過去のグループ記録等）は他のメンバーから非表示となり、30日間（720時間）保持された後に削除されます。追放された利用者は、保持期間中に個人記録への保存・新しいグループへの引き継ぎ・即時削除を選択できます。アカウント削除を実行した場合、サーバー上の関連データは消去されます。</p></section>
+<section class="card"><h2>8. ポリシーの改定とお問い合わせ窓口</h2><p>本ポリシーの内容は法令変更や機能改善に応じて改定することがあり、重要な変更時はアプリ内で通知・再確認を行います。本ポリシーおよび個人情報の取り扱いに関するお問い合わせは下記窓口までご連絡ください。</p><p>提供者：LogWith 運営者</p><p>お問い合わせ：logwith27@gmail.com</p></section>
+    <footer>
+      LogWith 運営者 ・ <a href="mailto:logwith27@gmail.com">logwith27@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
